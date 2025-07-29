@@ -1314,6 +1314,7 @@ JP TECHNOLOy
 <td>                                                  
 </td>
 </table>
+<form>
 <label>enter your name     </label>
 <input type='name'\</label><br>
 <label>password            </label>
