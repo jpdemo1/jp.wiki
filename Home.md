@@ -4,8 +4,6 @@
 <title>
 JP TECHNOLOy                                      
 </title>
-<link rel="stylesheet" type="text/css" href="style.css">
-</head>
 <style>
 h1
 {
@@ -35,6 +33,7 @@ body
 background-color:rgb( 150, 200, 250);
 }
 </style>
+</head>
 <body>
 <h1>JP TECHNOLOGY -software development
 </h1>
